@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Контакты</title>
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+
+    <div class="topbar">
+        <div class="container">
+            <div class="row">
+                <div class="col-4">
+                    <img src="img/phone.svg" alt="">
+                    8 812 219-20-19
+                </div>
+                <div class="col-4">
+                    <h4>Скидка 30% на первую уборку</h4>
+                </div>
+                <div class="col-4"></div>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-3">
+                    <a class="logo" href="index.html">
+                        <img src="img/logo.svg" alt="WipeUp">
+                    </a>
+                </div>
+                <div class="col-6">
+                    <nav>
+                        <a href="index.html">Главная</a>
+                        <a href="ServiceList.html">Услуги</a>
+                        <a href="Discounts.html">Акции</a>
+                        <a class="active" href="Contacts.html">Контакты</a>
+                    </nav>
+                </div>
+                <div class="col-3 text-end">
+                    <a class="btn-blue" href="#" data-bs-toggle="modal" data-bs-target="#order">Заказать уборку</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="contacts">
+            <div class="container">
+                <h2>Контакты</h2>
+                <div class="contacts-row">
+                    <div class="contact">
+                        <h3><img src="img/icon-user.svg" alt=""> Адрес</h3>
+                        <p class="text-gray">Таллинская улица, 5 офис 223, Санкт-Петербург, Россия</p>
+                    </div>
+                    <div class="contact">
+                        <h3><img src="img/icon-user.svg" alt=""> Телефоны</h3>
+                        <p class="text-gray">8 812 219-20-19<br>8 981 812-20-19</p>
+                    </div>
+                    <div class="contact">
+                        <h4><img src="img/icon-user.svg" alt=""> График работы</h4>
+                        <p class="text-gray">Круглосуточно<br>Без выходных</p>
+                    </div>
+                </div>
+                <img class="contacts-map" src="img/map.png" alt="Офис на Таллинской улице, Санкт-Петербург">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <h2>Чистота, которую видно. Свобода, которую чувствуешь</h2>
+                <p class="text-white">Работаем ежедневно, без выходных. Чистота без хлопот — в один клик.</p>
+                <a class="btn-white" href="#" data-bs-toggle="modal" data-bs-target="#order">Заказать уборку</a>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-6">
+                    <p>Адрес<br>Таллинская улица, 5 офис 223, Санкт-Петербург, Россия</p>
+                </div>
+                <div class="col-6 text-end">
+                    <p>8 812 219-20-19<br>8 981 812-20-19</p>
+                </div>
+            </div>
+            <div class="row footer-bottom">
+                <div class="col-6">
+                    <p>© 2026 ООО «WipeUp»</p>
+                </div>
+                <div class="col-6 text-end">
+                    <p>Политика конфиденциальности Пользовательское соглашение</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="order" tabindex="-1" role="dialog">
+        <div class="modal-dialog order-dialog" role="document">
+            <div class="modal-content order">
+                <form action="index.html" method="get">
+                    <div class="order-head">
+                        <h2>Заказ услуги</h2>
+                        <button class="order-close" type="button" data-bs-dismiss="modal">
+                            <img src="img/icon-close.svg" alt="Закрыть">
+                        </button>
+                    </div>
+                    <div class="field">
+                        <input type="text" name="name" placeholder="Ваше имя">
+                    </div>
+                    <div class="field">
+                        <input type="tel" name="phone" placeholder="Номер телефона">
+                    </div>
+                    <div class="field">
+                        <input type="text" name="date" placeholder="Дата">
+                    </div>
+                    <div class="field">
+                        <input type="text" name="address" placeholder="Адрес">
+                    </div>
+                    <button class="btn-blue" type="submit">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
